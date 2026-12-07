@@ -1,6 +1,6 @@
 # Data directory
 
-The nine original Big Data Bowl CSVs should be downloaded from Kaggle and
+The nine original Big Data Bowl CSVs should be downloaded from the Kaggle [page](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) and
 placed in the project-level `main_csvs/` directory. They are not duplicated in
 this repository.
 
