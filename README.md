@@ -4,7 +4,7 @@ Final project for STSCI 4981 by Sameer Nathawat & Duncan Park.
 
 This folder contains the actual scripts, derived CSV tables, feature definitions, and figures used in the paper.
 
-The raw Big Data Bowl files are not included. Download them from the official Kaggle competition page and place them in the expected `main_csvs/` location before rebuilding the analysis.
+The raw Big Data Bowl files are not included. Download them from the official Kaggle competition [page](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data) and place them in the expected `main_csvs/` location before rebuilding the analysis.
 
 ## Reproducing the Analysis
 
